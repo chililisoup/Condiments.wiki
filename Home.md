@@ -9,4 +9,4 @@
 | ![Rail Intersection](https://github.com/user-attachments/assets/2d463cfe-c792-45e8-ae69-4bd441c04c7d) | **Rail Intersection** <br><br> Crafted with 2 rails <br> Works as expected |
 | ![Analog Rails](https://github.com/user-attachments/assets/a3377e42-e9e0-4255-b6dd-9e458da5bc88) | **Analog Rails** <br><br> Crafted with a single powered rail, redstone, and quartz <br> Speed determined by redstone power level <br> Speed ranges from 0-1.5x powered rail speed <br> Much faster acceleration compared to powered rails <br> Rail power can be read by a comparator |
 
-More to come soon!
+Expect more to come!
